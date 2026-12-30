@@ -54,7 +54,7 @@ async function registerServiceWorker(retryCount = 0) {
             }
         });
 
-        console.log('ServiceWorker registration successful for:', scope);
+        console.log('ServiceWorker registration successful for:', basePath);
 
         // Verify registration was successful
         if (!registration.active && !registration.installing && !registration.waiting) {
